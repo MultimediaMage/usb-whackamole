@@ -1,0 +1,2 @@
+dmesg has "USB" right in it and the serial #, would be nice to find a way without root like lspci, udevadm monitor --property --subsystem-match=block, scan for luns, lsusb, lshw, 
+others to poll info with - stat, check changes in files in /dev/block, dmidecode, hw-probe
