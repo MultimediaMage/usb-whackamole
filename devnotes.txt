@@ -1,2 +1,8 @@
 dmesg has "USB" right in it and the serial #, would be nice to find a way without root like lspci, udevadm monitor --property --subsystem-match=block, scan for luns, lsusb, lshw, 
 others to poll info with - stat, check changes in files in /dev/block, dmidecode, hw-probe
+
+echo "- - -" | tee /sys/class/scsi_host/host*/scan (resets and detects everything if run as root?!), saw "echo 1 > /sys/class/pci_bus/domain\:bus/rescan" too listed as doing the same thing
+
+OS X -
+ioreg -p IOUSB -l -w 0
+system_profiler SPUSBDataType 
