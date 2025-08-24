@@ -1,0 +1,1 @@
+You can use &> to redirect both stdout and stderr to a file. This is shorthand for command > output.txt 2>&1 where the 2>&1 means send stderr to the same place
